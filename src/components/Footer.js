@@ -11,7 +11,7 @@ export const Footer = () => {
       <footer className="o-footer">
         <div className="o-footer__inner container">
           <p className="o-footer__label o-footer__cors">
-            © 2025 Learnew. <br /> Все права защищены.
+            © 2025 - 2026 Learnew. <br /> Все права защищены.
           </p>
           <div className="o-footer__links">
             <a href="mailto:support@ learnew.ru?subject=Вопрос с learnew" className="app-main__link app-main__text">
