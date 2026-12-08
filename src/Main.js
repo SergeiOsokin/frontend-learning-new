@@ -29,7 +29,7 @@ import { ProfilePage } from './pages/ProfilePage';
 import { ResetForm } from './components/ResetForm';
 import { RoomPage } from './pages/RoomPage';
 import { Room } from './components/room';
-import { BasePage } from './pages/BasePage';
+import { BasePage2 } from './pages/BasePage2';
 import { AiPage } from './pages/AiPage';
 import { Loader } from './components/Loader';
 import { FeedPage } from './pages/FeedPage';
@@ -74,7 +74,7 @@ const Main = () => {
             <Route exact path='/categories' component={Categories} />
             <Route exact path='/recover' component={ResetForm} />
 
-            <Route exact path='/base' component={BasePage} />
+            <Route exact path='/base' component={BasePage2} />
 
             <Route exact path='/education' component={EducationPage} />
 

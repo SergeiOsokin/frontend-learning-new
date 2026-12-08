@@ -1,5 +1,9 @@
 import React, { useEffect, useState } from 'react';
 import { useHistory } from 'react-router-dom/cjs/react-router-dom.min';
+import '../App.css';
+
+import { BrowserRouter } from 'react-router-dom';
+import ReactDOM from 'react-dom';
 
 import { useHttp } from '../hooks/http.hook';
 import { useMessage } from '../hooks/message.hook';
@@ -9,6 +13,7 @@ import { autoResize } from '../hooks/autoResize.hook';
 import { FooterInner } from '../components/Footer';
 import { Header } from '../components/Header';
 import { BaseTestForm } from '../components/BaseTestForm';
+import Main from '../Main';
 
 export const BasePage = () => {
     const { loading, request } = useHttp();
@@ -709,3 +714,11 @@ Would — вежливая просьба, предпочтение, услов�
         </>
     )
 };
+
+ReactDOM.render(
+    <BrowserRouter>
+        <Main />
+        <BasePage />
+    </BrowserRouter>,
+    document.getElementById('root')
+);

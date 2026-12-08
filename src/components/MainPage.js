@@ -351,6 +351,7 @@ export const MainPage = () => {
                                 Регистрация
                             </a> */}
                             <Link className="board-link__elem" to="/base">Это база</Link>
+                            {/* <Link className="board-link__elem" href="./base.html">Это база</Link> */}
                         </div>
                     </div>
                     <div className="o-main__grid-7 tb-grid">

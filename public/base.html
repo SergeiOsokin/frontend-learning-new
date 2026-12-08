@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no" />
+  <meta name="robots" content="index" />
+  <meta name="autor" content="Sergei Osokin">
+  <meta name="Copyright" content="Sergei Osokin">
+  <meta name="yandex-verification" content="fedd748e123fd868" />
+  <meta name="description"
+    content="Изучайте английский с LearNew: слова, заметки, квизы, статьи. Учитесь самостоятельно или с преподавателем, системно и эффективно.">
+  <meta name="keywords"
+    content="изучение английского языка выучить английский самостоятельно обучение английскому для взрослых заметки для изучения языка интервальное повторение слов инструменты для самостоятельного обучения платформа для преподавателей языков " />
+  <meta name="theme-color" content="#FFFFFF">
+  <!-- <title>Рабочая тетрадь по иностранному языку</title> -->
+  <title>LearNew — база английского языка</title>
+  <link rel="canonical" href="https://learnew.ru" />
+  <link rel="shortcut icon" type="image/x-icon" sizes="16x16" href="./img/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="manifest" href="manifest.json" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&family=Unbounded:wght@200..900&display=swap"
+    rel="stylesheet">
+  <!-- <meta http-equiv="refresh" content="0;URL=https://learnew.ru"/> -->
+  <meta property="og:title" content="LearNew - платформа для изучения: словарь, заметки, квизы" />
+  <meta property="og:site_name" content="LearNew">
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://learnew.ru" />
+  <meta property="og:image" content="https://learnew.ru/static/media/home-image.60179fb9163ac33f7188.webp" />
+  <meta property="og:description"
+    content="Создание словаря иностранных слов, заметок, правил. Преподавание иностранных языков." />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "LearNew",
+    "url": "https://learnew.ru/",
+    "description": "Платформа для изучения английского и других языков: словарь, заметки, квизы и интервальное повторение слов.",
+    "inLanguage": "ru",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://learnew.ru/dictionary?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+</head>
+
+<body class="app-wrapper" id="root">
+  <div class="app-inner">
+    <aside class="app-aside">
+      <div class="app-aside__top"><a class="" href="/">
+          <div class="app-aside__logo logo"><svg viewBox="0 0 174 24" fill="none">
+              <path
+                d="M22.4142 22.4104C20.3099 24.5299 16.8829 24.5299 14.77 22.4104C14.435 22.0757 14.2289 21.7839 14.0828 21.5694C12.4939 19.1152 14.1516 17.073 12.7773 14.4043C12.2963 13.4689 11.6006 12.7653 11.3945 12.5593C11.1883 12.3534 10.4067 11.5811 9.35027 11.0748C6.63613 9.76192 4.65205 11.3837 2.29865 9.77908C2.11828 9.65895 1.8692 9.47016 1.57717 9.17841C-0.527152 7.05889 -0.527152 3.62648 1.58576 1.50696C3.91339 -0.827077 7.79565 -0.149175 9.23003 1.50696C9.40181 1.70433 9.4877 1.86737 9.66807 2.18487C11.2055 5.00803 9.89997 6.72423 11.1626 9.28996C11.6779 10.3454 12.3908 11.0662 12.6485 11.3151C12.9061 11.5725 13.6706 12.3276 14.7442 12.8339C17.4498 14.1039 19.3995 12.5508 21.7013 14.1382C21.8817 14.2584 22.1222 14.4472 22.4228 14.7389C24.5272 16.8499 24.5272 20.2908 22.4142 22.4104Z"
+                fill="url(#paint0_linear_65_2028)"></path>
+              <path
+                d="M18.4269 11.1429C21.5039 11.1429 23.9983 8.64844 23.9983 5.57143C23.9983 2.49441 21.5039 0 18.4269 0C15.3499 0 12.8555 2.49441 12.8555 5.57143C12.8555 8.64844 15.3499 11.1429 18.4269 11.1429Z"
+                fill="#DAFB59"></path>
+              <path
+                d="M5.57143 24C8.64844 24 11.1429 21.5056 11.1429 18.4286C11.1429 15.3516 8.64844 12.8572 5.57143 12.8572C2.49441 12.8572 0 15.3516 0 18.4286C0 21.5056 2.49441 24 5.57143 24Z"
+                fill="#F6F6F1"></path>
+              <path
+                d="M40.422 2.5V20.05L38.42 18.1H53.058V22H36.002V2.5H40.422ZM62.9508 22.39C61.2001 22.39 59.6315 22.0693 58.2448 21.428C56.8755 20.7693 55.7921 19.8507 54.9948 18.672C54.2148 17.4933 53.8248 16.124 53.8248 14.564C53.8248 13.0213 54.1975 11.6693 54.9428 10.508C55.7055 9.34667 56.7455 8.44533 58.0628 7.804C59.3801 7.14533 60.8795 6.816 62.5608 6.816C64.2768 6.816 65.7501 7.19733 66.9808 7.96C68.2115 8.70533 69.1561 9.76267 69.8148 11.132C70.4908 12.5013 70.8288 14.1133 70.8288 15.968H57.3088V13.082H68.4888L66.7988 14.122C66.7295 13.2553 66.5128 12.5187 66.1488 11.912C65.8021 11.3053 65.3255 10.8373 64.7188 10.508C64.1121 10.1787 63.4015 10.014 62.5868 10.014C61.7028 10.014 60.9315 10.196 60.2728 10.56C59.6315 10.9067 59.1288 11.4007 58.7648 12.042C58.4181 12.666 58.2448 13.4027 58.2448 14.252C58.2448 15.2747 58.4701 16.15 58.9208 16.878C59.3715 17.606 60.0301 18.1607 60.8968 18.542C61.7635 18.9233 62.8121 19.114 64.0428 19.114C65.1521 19.114 66.2701 18.958 67.3968 18.646C68.5235 18.3167 69.5375 17.8573 70.4388 17.268V20.18C69.4681 20.8733 68.3328 21.4193 67.0328 21.818C65.7501 22.1993 64.3895 22.39 62.9508 22.39ZM86.9145 22L86.2905 16.592L86.9925 14.616L86.2905 12.666L86.9145 7.206H91.4125L90.5545 14.616L91.4125 22H86.9145ZM88.0585 14.616C87.7811 16.176 87.2698 17.5453 86.5245 18.724C85.7965 19.8853 84.8691 20.7867 83.7425 21.428C82.6331 22.0693 81.3851 22.39 79.9985 22.39C78.5598 22.39 77.2858 22.0693 76.1765 21.428C75.0671 20.7693 74.2005 19.8593 73.5765 18.698C72.9698 17.5193 72.6665 16.1587 72.6665 14.616C72.6665 13.056 72.9698 11.6953 73.5765 10.534C74.2005 9.35533 75.0671 8.44533 76.1765 7.804C77.2858 7.14533 78.5598 6.816 79.9985 6.816C81.3851 6.816 82.6331 7.13667 83.7425 7.778C84.8691 8.41933 85.8051 9.32933 86.5505 10.508C87.2958 11.6693 87.7985 13.0387 88.0585 14.616ZM77.0605 14.616C77.0605 15.4827 77.2338 16.2453 77.5805 16.904C77.9445 17.5627 78.4385 18.0827 79.0625 18.464C79.6865 18.828 80.4058 19.01 81.2205 19.01C82.0351 19.01 82.7978 18.828 83.5085 18.464C84.2365 18.0827 84.8778 17.5627 85.4325 16.904C85.9871 16.2453 86.4205 15.4827 86.7325 14.616C86.4205 13.7493 85.9871 12.9867 85.4325 12.328C84.8778 11.652 84.2365 11.132 83.5085 10.768C82.7978 10.3867 82.0351 10.196 81.2205 10.196C80.4058 10.196 79.6865 10.3867 79.0625 10.768C78.4385 11.132 77.9445 11.652 77.5805 12.328C77.2338 12.9867 77.0605 13.7493 77.0605 14.616ZM93.6137 7.206H98.0077L98.8917 12.536V22H94.5497V12.068L93.6137 7.206ZM106.094 7.05V10.794C105.643 10.69 105.192 10.612 104.742 10.56C104.291 10.508 103.866 10.482 103.468 10.482C102.601 10.482 101.821 10.664 101.128 11.028C100.434 11.392 99.8884 11.9553 99.4897 12.718C99.0911 13.4807 98.8917 14.4427 98.8917 15.604L97.9817 14.512C98.0857 13.4547 98.2764 12.4667 98.5537 11.548C98.8311 10.612 99.2124 9.79733 99.6977 9.104C100.2 8.39333 100.816 7.83867 101.544 7.44C102.272 7.024 103.138 6.816 104.144 6.816C104.473 6.816 104.802 6.842 105.132 6.894C105.478 6.92867 105.799 6.98067 106.094 7.05ZM107.401 7.206H111.743L112.679 12.848V22H108.337V12.198L107.401 7.206ZM118.321 6.816C119.725 6.816 120.921 7.102 121.909 7.674C122.897 8.22867 123.651 9.026 124.171 10.066C124.691 11.106 124.951 12.3453 124.951 13.784V22H120.609V14.434C120.609 13.0993 120.288 12.094 119.647 11.418C119.006 10.7247 118.07 10.378 116.839 10.378C116.007 10.378 115.27 10.5687 114.629 10.95C114.005 11.314 113.52 11.8253 113.173 12.484C112.844 13.1427 112.679 13.9313 112.679 14.85L111.249 14.096C111.422 12.536 111.838 11.2187 112.497 10.144C113.156 9.06933 113.988 8.246 114.993 7.674C115.998 7.102 117.108 6.816 118.321 6.816ZM136.355 22.39C134.604 22.39 133.036 22.0693 131.649 21.428C130.28 20.7693 129.196 19.8507 128.399 18.672C127.619 17.4933 127.229 16.124 127.229 14.564C127.229 13.0213 127.602 11.6693 128.347 10.508C129.11 9.34667 130.15 8.44533 131.467 7.804C132.784 7.14533 134.284 6.816 135.965 6.816C137.681 6.816 139.154 7.19733 140.385 7.96C141.616 8.70533 142.56 9.76267 143.219 11.132C143.895 12.5013 144.233 14.1133 144.233 15.968H130.713V13.082H141.893L140.203 14.122C140.134 13.2553 139.917 12.5187 139.553 11.912C139.206 11.3053 138.73 10.8373 138.123 10.508C137.516 10.1787 136.806 10.014 135.991 10.014C135.107 10.014 134.336 10.196 133.677 10.56C133.036 10.9067 132.533 11.4007 132.169 12.042C131.822 12.666 131.649 13.4027 131.649 14.252C131.649 15.2747 131.874 16.15 132.325 16.878C132.776 17.606 133.434 18.1607 134.301 18.542C135.168 18.9233 136.216 19.114 137.447 19.114C138.556 19.114 139.674 18.958 140.801 18.646C141.928 18.3167 142.942 17.8573 143.843 17.268V20.18C142.872 20.8733 141.737 21.4193 140.437 21.818C139.154 22.1993 137.794 22.39 136.355 22.39ZM165.847 19.634H164.417L169.045 7.206H173.387L167.667 22H163.221L158.281 9.234H159.841L154.823 22H150.377L144.657 7.206H149.051L153.705 19.634H152.223L156.955 7.206H161.193L165.847 19.634Z"
+                fill="#F6F6F1"></path>
+              <defs>
+                <linearGradient id="paint0_linear_65_2028" x1="11.6624" y1="-5.08184" x2="13.1863" y2="71.0581"
+                  gradientUnits="userSpaceOnUse">
+                  <stop offset="0.0729" stop-color="#DAFB59"></stop>
+                  <stop offset="0.1024" stop-color="#D1F860"></stop>
+                  <stop offset="0.1499" stop-color="#BAEE72"></stop>
+                  <stop offset="0.2097" stop-color="#93DF8F"></stop>
+                  <stop offset="0.2792" stop-color="#5DCAB8"></stop>
+                  <stop offset="0.3561" stop-color="#19B0EC"></stop>
+                  <stop offset="0.3825" stop-color="#00A6FF"></stop>
+                </linearGradient>
+              </defs>
+            </svg></div>
+        </a>
+        <nav class="app-aside__nav nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link --th-active" href="/base"><svg class="nav__icon"
+                  viewBox="0 0 32 32" fill="none">
+                  <path
+                    d="M6.66797 25.3333V5.33333C6.66797 4.97971 6.80844 4.64057 7.05849 4.39052C7.30854 4.14048 7.64768 4 8.0013 4H24.0013C24.3549 4 24.6941 4.14048 24.9441 4.39052C25.1942 4.64057 25.3346 4.97971 25.3346 5.33333V22.6667H9.33464C8.62739 22.6667 7.94911 22.9476 7.44902 23.4477C6.94892 23.9478 6.66797 24.6261 6.66797 25.3333ZM6.66797 25.3333C6.66797 26.0406 6.94892 26.7189 7.44902 27.219C7.94911 27.719 8.62739 28 9.33464 28H25.3346M12.0013 4V22.6667M21.3346 22.6667V28"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg><span class="nav__text">Это база</span></a></li>
+          </ul>
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link " href="/feed"><svg class="nav__icon" viewBox="0 0 32 32"
+                  fill="none">
+                  <path
+                    d="M6.66797 25.3333V5.33333C6.66797 4.97971 6.80844 4.64057 7.05849 4.39052C7.30854 4.14048 7.64768 4 8.0013 4H24.0013C24.3549 4 24.6941 4.14048 24.9441 4.39052C25.1942 4.64057 25.3346 4.97971 25.3346 5.33333V22.6667H9.33464C8.62739 22.6667 7.94911 22.9476 7.44902 23.4477C6.94892 23.9478 6.66797 24.6261 6.66797 25.3333ZM6.66797 25.3333C6.66797 26.0406 6.94892 26.7189 7.44902 27.219C7.94911 27.719 8.62739 28 9.33464 28H25.3346M12.0013 4V22.6667M21.3346 22.6667V28"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg><span class="nav__text">Лента</span></a></li>
+          </ul>
+        </nav>
+      </div>
+      <nav class="app-aside__bot nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="/registration"><svg class="nav__icon" viewBox="0 0 32 32"
+                fill="none">
+                <path
+                  d="M26.6654 15.9999H10.6654M26.6654 15.9999L21.332 21.3333M26.6654 15.9999L21.332 10.6666M11.9987 5.33325H9.33203C8.27117 5.33325 7.25375 5.75468 6.5036 6.50482C5.75346 7.25497 5.33203 8.27239 5.33203 9.33325V22.6666C5.33203 23.7275 5.75346 24.7449 6.5036 25.495C7.25375 26.2452 8.27117 26.6666 9.33203 26.6666H11.9987"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg><span class="nav__text">Регистрация</span></a></li>
+          <li class="nav__item"><a class="nav__link" href="/authorization"><svg class="nav__icon" viewBox="0 0 32 32"
+                fill="none">
+                <path
+                  d="M26.6654 15.9999H10.6654M26.6654 15.9999L21.332 21.3333M26.6654 15.9999L21.332 10.6666M11.9987 5.33325H9.33203C8.27117 5.33325 7.25375 5.75468 6.5036 6.50482C5.75346 7.25497 5.33203 8.27239 5.33203 9.33325V22.6666C5.33203 23.7275 5.75346 24.7449 6.5036 25.495C7.25375 26.2452 8.27117 26.6666 9.33203 26.6666H11.9987"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg><span class="nav__text">Войти</span></a></li>
+        </ul>
+      </nav>
+    </aside>
+    <main class="app-main">
+      <header class="app-main__top base">
+        <div class="app-main__left">
+          <h1 class="app-main__title">Это база</h1>
+        </div>
+        <div class="app-main__right">
+          <div class="app-main__search app-search --th-active"><input type="text" placeholder="Search text"
+              class="app-search__elem" id="search" autocomplete="off" value=""><button
+              class="app-search__delete line-btn-dark"><svg class="icon" viewBox="0 0 24 24" fill="none">
+                <path d="M5 19L18.93 5M19 19L5.07 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round"></path>
+              </svg></button>
+            <div class="app-search__icon"><svg class="icon" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M20 20L16.8889 16.8889M16.4444 10.2222C16.4444 11.0393 16.2835 11.8484 15.9708 12.6034C15.6581 13.3583 15.1998 14.0442 14.622 14.622C14.0442 15.1998 13.3583 15.6581 12.6034 15.9708C11.8484 16.2835 11.0393 16.4444 10.2222 16.4444C9.40511 16.4444 8.596 16.2835 7.84108 15.9708C7.08617 15.6581 6.40023 15.1998 5.82245 14.622C5.24466 14.0442 4.78633 13.3583 4.47364 12.6034C4.16094 11.8484 4 11.0393 4 10.2222C4 8.57199 4.65555 6.98934 5.82245 5.82245C6.98934 4.65555 8.57199 4 10.2222 4C11.8725 4 13.4551 4.65555 14.622 5.82245C15.7889 6.98934 16.4444 8.57199 16.4444 10.2222Z"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+              </svg></div>
+          </div>
+        </div>
+      </header>
+      <main class="app-main__mid">
+        <section class="task-more">
+          <h3 class="task-more__title"></h3>
+          <ul class="task-more__list">
+            <li class="task-step" id="other" basetheme="13">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Базовая структура предложений</h4><svg class="task-step__icon"
+                  viewBox="0 0 16 9" fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Базовый порядок в английском:
+субъект (С) – глагол (Г) – объект/дополнение (О/Д)
+👉 Пример: Простое утвердительное 
+С + Г + О/Д — I read books
+👉 Пример: Вопросительное 
+Do/Does/Did + С + Г + О/Д — Do you read books?
+👉 Пример: 
+Отрицательное С + do/does/did not + Г + О/Д — I don't read books
+👉 Пример: 
+С модальным глаголом С + Modal + Г + С/Д — I can read books</textarea></p>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="14">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Множественное число</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Есть несколько вариантов образования множественного числа: 
+● Базовое правило, добавить к существительному -s
+👉 Пример: cat -&gt; catS
+● Если слово заканчивается на -s, -ss, -sh, -ch, -x, -o, добавляется окончание -es
+👉 Пример: box -&gt; boxes
+● Если слово заканчивается на согласную + y, y меняется на i и добавляется -es
+👉 Пример: country -&gt; countries
+● Если слово оканчивается на -f или -fe, f меняется на v и добавляется -es
+👉 Пример: knife -&gt; knives
+● Исключения
+👉 Пример: man -&gt; men; child -&gt; children; woman -&gt; women; foot -&gt; feet; tooth -&gt; teeth</textarea></p>
+              </div>
+            </li>
+            <li class="task-step" id="rules" basetheme="1">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Артикли</h4><svg class="task-step__icon" viewBox="0 0 16 9" fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_rules --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text rules" placeholder="Название" type="text"
+                    name="rules" autocomplete="off" disabled="" required="" maxlength="2000">Артикль a/an (an используется перед гласными) может употребляться только с существительными в единственном числе.
+A/an указывает на то, что речь идет о предмете впервые, а the ― на то, что предмет нам уже знаком.
+📝 Если вместо a/an можно сказать "один из" или "какой-то", то используйте a/an, если вместо the можно сказать "тот самый" или "те самые", то используйте the.
+</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="words" basetheme="2">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Present Simple</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_words --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text words" placeholder="Название" type="text"
+                    name="words" autocomplete="off" disabled="" required="" maxlength="200">Используется для: 
+●	описания регулярного, повторяющегося действия. 
+👉 Пример: I drink coffee every day. — Я пью кофе каждый день.
+●	рассказа о каком-то факте. 
+👉 Пример: The sea is salty — Море соленое.
+●	будущее время, если речь идёт о чем-то по расписанию 
+👉 Пример: The film starts at 10. — Фильм начинается в 10.
+📝 Маркеры: usually (обычно), often (часто), never (никогда), always (всегда), sometimes (иногда), every day (каждый день), rarely (редко).
+Форма образования: Основная форма глагола V1</textarea></p><button
+                  class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="read" basetheme="3">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Past Simple</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_read --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text read" placeholder="Название" type="text"
+                    name="read" autocomplete="off" disabled="" required="" maxlength="500">Используется для:  
+●	рассказа о прошлом действии, когда известно когда это произошло.  
+👉 Пример: I bought this book yesterday. — Я купила эту книгу вчера. 
+●	рассказ о действии, которое повторялось в прошлом. Например, привычки.
+👉 Пример: I rode my bike to work every day. — Каждый день я ездил на работу на своём велосипеде.
+●	рассказа историй.  
+👉 Пример: He viewed my profile on LinkedIn. Soon afterwards, I received a message with an invitation for an interview. — Он просмотрел мой профиль на LinkedIn. Вскоре после этого я получил сообщение с приглашением на собеседование.
+📝 Маркеры: yesterday (вчера), an hour ago (час назад), last week (на прошлой неделе), the other (day на днях), in 2023 (в 2023 году). 
+Форма образования: V2 (-ed) </textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="translate" basetheme="4">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Future Simple</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_translate --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text translate" placeholder="Название" type="text"
+                    name="translate" autocomplete="off" disabled="" required="" maxlength="500">Используется для:  
+●	описания событий, которые будут происходить в будущем.   
+👉 Пример: : I will probably go to Europe next year. — В следующем году я возможно отправлюсь в Европу. 
+●	описания будущего факта.  
+👉 Пример: The sun will rise at 6 a.m. tomorrow. — Солнце взойдёт завтра в 6 утра.
+●	описания предположения или прогнозов.   
+👉 Пример: I think she will win the competition . — Я думаю, она победит в соревновании.
+●	описания намерения возникшее в момент речи (спонтанное решение).   
+👉 Пример: I’m thirsty. I will buy some water - Я хочу пить. Куплю воды.
+📝 Маркеры: tomorrow (завтра), tonight (сегодня вечером), soon (скоро), next time (в следующий раз), in five years (через пять лет), in 2025 (в 2025 году). 
+Форма образования: will + V1 </textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="5">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Present Continuous</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Используется для:  
+● описания действий, происходящих в настоящий момент или в текущий период времени. 
+👉 Пример: I'm covering for Lana this week because she's sick. — Я подменяю Лану на неделе, потому что она болеет.
+● сообщить о заранее намеченных планах или твёрдых намерениях на будущее.. 
+👉Пример: I am going on vacation in September. — Я поеду в отпуск в сентябре.
+● обозначения процессов, которые развиваются или меняются прямо сейчас.
+👉 Пример: The edtech market is growing rapidly — EdTech-рынок растёт стремительно.
+● выразить недовольство или раздражение по поводу чьих‑либо повторяющихся действий.. 
+👉 Пример: She's always trying to make me do her job for her. — Она всегда пытается заставить меня делать за неё её работу. 
+📝 Маркеры: all day (весь день), this week (на этой неделе), all the time (всё время), always (всегда), constantly (постоянно). 
+Форма образования: to be + Ving.</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="6">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Past Continuous</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Используется для: 
+●	описания действия, которое продолжалось в течение определённого периода в прошлом.  
+👉 Пример: I was reading this book all day yesterday. — Я вчера целый день читала эту книгу. 
+●	подчеркнуть, что действие находилось в процессе выполнения в конкретный момент в прошлом.  
+👉  Пример: I was eating yesterday at 7 p.m. — Вчера в 7 часов вечера я ел.
+📝 Маркеры: all day (весь день), all the time (всё время). 
+Форма образования: was/were + Ving. </textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="7">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Future Continuous</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Используется для:
+●	рассказа о действии, которое будет длиться в определённый момент в будущем. 
+👉 Пример: Tomorrow morning I will be taking the English exam. — Завтра утром я буду сдавать экзамен по английскому языку. 
+📝 Маркеры: tomorrow morning (завтра утром), all day tomorrow (целый день завтра), next week (на следующей неделе).
+Форма образования: will be + Ving.</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="8">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Present Perfect</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Используется для: 
+●	описания личного опыта.   
+👉 Пример: I have been to Italy twice. — Я два раза была в Италии.
+●	рассказа о результате.   
+👉 Пример: My car has broken down. — Моя машина сломалась.
+●	описания достижений.   
+👉 Пример: He has won 15 gold medals. — Он завоевал 15 золотых медалей.
+●	описания действия или состояния, которое началось в прошлом и не закончилось до сих пор.   
+👉 Пример: I've lived here since 2015 — Я живу здесь с 2015 года. 
+📝 Маркеры: never (никогда), yet (ещё), already (уже), recently (недавно).
+Форма образования: have/has + V3 (-ed)</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="9">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Past Perfect</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Используется для:
+●	рассказа о действии, которое закончилось к определённому моменту в прошлом или перед началом другого действия в прошлом.  
+👉 Пример: She had returned home before they woke up. — Она вернулась домой к моменту, когда они проснулись. 
+📝 Маркеры: before (до), by that time (к тому времени), by August (к августу).
+Форма образования: had + V3 (-ed)</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="10">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Future Perfect</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Используется для: 
+● описание действия, которое завершится к определённому моменту в будущем.
+👉 Пример: I will have finished my essay by tomorrow. — Я завершу своё эссе к завтрашнему дню. 
+📝 Маркеры: by tomorrow / tuesday и т.д (к завтрашнему дню, вторнику), by August (к августу)
+Форма образования: will have + V3 (-ed)</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="11">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Present Perfect Continuous</h4><svg class="task-step__icon"
+                  viewBox="0 0 16 9" fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Используется для: 
+● описания действия, которое началось и длилось какое-то время в прошлом и всё ещё длится в настоящем, или если действие закончилось недавно — и виден результат.
+👉 Пример: He has been working since early morning. — Он работает с раннего утра (работает до сих пор, ещё не закончил). 
+● Указывает на повторяющееся действие — оно началось в прошлом и всё ещё продолжается в момент речи.
+👉 Пример: Alice has been attending yoga classes every Wednesday for the past year. — Весь прошлый год Элис ходила на занятия йогой каждую среду. 
+📝 Маркеры: for (в течение) и since (с тех пор). 
+Форма образования: have/has been + Ving</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="12">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Past Perfect Continuous</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Используется для: 
+● описания действия, которое началось в прошлом, продолжалось какое-то время и закончилось перед неким моментом в прошлом.
+👉  Пример: I had been waiting for two hours when he called me. — Я ждала уже два часа, когда он позвонил мне.
+📝 Маркеры:  for (в течение) и since (с тех пор).
+Форма образования: had been + Ving</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+            <li class="task-step" id="other" basetheme="15">
+              <div class="task-step__header">
+                <h4 class="task-step__title">Модальные глаголы</h4><svg class="task-step__icon" viewBox="0 0 16 9"
+                  fill="none">
+                  <path d="M15 1L8 8L1 1" stroke="#CDCDCD" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div class="task-step__body body_other --th-disabled">
+                <p class="task-step__text"><textarea class=" app-area-text other" placeholder="Название" type="text"
+                    name="other" autocomplete="off" disabled="" required="" maxlength="300">Modal verbs (модальные глаголы) в английском — вспомогательные глаголы, передающие отношение к действию (возможность, необходимость, способность, вероятность, разрешение/запрет). 
+●	Основные модальные глаголы:
+Can/Could — возможность, способность, разрешение
+May/Might — разрешение, вероятность
+Must — необходимость, обязанность, строгий запрет
+Should — совет, рекомендация, мягкое обязательство
+Would — вежливая просьба, предпочтение, условие.   
+👉 Пример: 
+"I can speak English" (способность)
+"You should see a doctor" (совет)
+"Students must wear uniforms" (обязанность)
+"May I come in?" (просьба о разрешении)
+"It might rain tomorrow" (вероятность)
+📝 Особенности: 
+- После модального глагола всегда используется базовая (начальная) форма глагола без  to: She can swim (не "to swim").
+- Модальные глаголы не изменяются от местоимений: I/You/He/She/We/They must go.
+- Вопросительные и отрицательные формы образуются без вспомогательных глаголов: Can you help me? I cannot help you.. (не "Do can you help me")
+</textarea></p><button class="o-form__action btn btn-dark">Закрепить</button>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </main>
+      <div name="cookie-banner" class="cookie-banner" style="display: block;">
+        <div>
+          <p class="cookie-banner__text">Этот сайт использует cookies для работы и аналитики. Подробнее в<a
+              name="policy" class="o-footer__label o-footer__link" href="/privacy">Политика конфиденциальности</a></p>
+          <div class="cookie-banner__bottoms"><button class="cookie-banner__bottom_accept">Принять все</button><button
+              class="cookie-banner__bottom_reject">Принять только необходимые для работы</button></div>
+        </div>
+      </div>
+      <footer class="app-main__bot">
+        <p class="app-main__copyright app-main__text">© 2025 - 2026 Learnew. <br> Все права защищены.</p>
+        <ul class="app-main__links">
+          <li class="app-main__link-wrapper"><a href="mailto:support@learnew.ru?subject=Вопрос с learnew"
+              class="app-main__link app-main__text">Поддержка</a></li>
+          <li class="app-main__link-wrapper"><a class="app-main__link app-main__text" href="/agreement">Условия
+              использования</a></li>
+          <li class="app-main__link-wrapper"><a name="policy" class="app-main__link app-main__text"
+              href="/privacy">Политика конфиденциальности</a></li>
+        </ul>
+      </footer>
+    </main>
+  </div>
+</body>
+
+</html>
